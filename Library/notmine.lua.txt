@@ -9,7 +9,7 @@ local Players = game:GetService("Players")
 local LocalPlayer = Players.LocalPlayer
 
 -- Custom Logo Asset ID
-local CUSTOM_LOGO_ID = "rbxassetid://139568612294283"
+local CUSTOM_LOGO_ID = "rbxassetid://98998196254859"
 
 -- Clean previous instances
 if CoreGui:FindFirstChild("PastaCompleteUI") then
