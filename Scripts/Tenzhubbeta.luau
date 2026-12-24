@@ -1,3 +1,5 @@
+-- This file was protected using Luraph Obfuscator v15.2 [https://lura.ph/]
+
 return (function(...)
 --!at:v5:901a36518b41
 (function(...)
