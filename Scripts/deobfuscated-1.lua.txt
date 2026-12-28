@@ -1,0 +1,269 @@
+-- This file was generated at discord.gg/syncrypt
+
+if not game:IsLoaded() then
+	game.Loaded:Wait()
+end
+
+local Players = game:GetService("Players")
+
+game:GetService("TweenService")
+game:GetService("Lighting")
+
+local LocalPlayer = Players.LocalPlayer
+
+while not LocalPlayer do
+	Players:GetPropertyChangedSignal("LocalPlayer"):Wait()
+	LocalPlayer = Players.LocalPlayer
+end
+
+local s1 = "https://raw.githubusercontent.com/wadhiaubsjdh8yhwda/a/refs/heads/main/TowerOfHell"
+local t1 = {
+	[7211666966] = {
+		name = "Tower Of Jump",
+		url = "https://raw.githubusercontent.com/wadhiaubsjdh8yhwda/a/refs/heads/main/TOJ"
+	},
+	[89469502395769] = {
+		name = "Kick a Lucky Block",
+		url = "https://raw.githubusercontent.com/wadhiaubsjdh8yhwda/a/refs/heads/main/KALB"
+	},
+	[5496455308] = {
+		name = "Tower FL",
+		url = "https://raw.githubusercontent.com/wadhiaubsjdh8yhwda/a/refs/heads/main/TowerFL"
+	},
+	[74023858073178] = {
+		name = "Bike For Eggs",
+		url = "https://raw.githubusercontent.com/wadhiaubsjdh8yhwda/a/refs/heads/main/BikeForEggs"
+	},
+	[95168737547508] = {
+		name = "Steal a Pet and Ride it!",
+		url = "https://raw.githubusercontent.com/wadhiaubsjdh8yhwda/a/refs/heads/main/StealaPetAndRideIt"
+	},
+	[71335623205843] = {
+		name = "Night Rider 🏍️",
+		url = "https://raw.githubusercontent.com/wadhiaubsjdh8yhwda/a/refs/heads/main/NightRider"
+	},
+	[98628861455414] = {
+		name = "Bike Universe - Stunt Valley",
+		url = "https://raw.githubusercontent.com/wadhiaubsjdh8yhwda/a/refs/heads/main/BikeUniverse"
+	},
+	[103376974041760] = {
+		name = "Bike Universe - Sunset City",
+		url = "https://raw.githubusercontent.com/wadhiaubsjdh8yhwda/a/refs/heads/main/BikeUniverse"
+	},
+	[134208374070900] = {
+		name = "Monochrome",
+		url = "https://raw.githubusercontent.com/wadhiaubsjdh8yhwda/a/refs/heads/main/Monochrome"
+	},
+	[122840796290490] = {
+		name = "Kukirin Life",
+		url = "https://raw.githubusercontent.com/wadhiaubsjdh8yhwda/a/refs/heads/main/KukirinLife"
+	},
+	[138381251771770] = {
+		name = "Drain the Lake",
+		url = "https://raw.githubusercontent.com/wadhiaubsjdh8yhwda/a/refs/heads/main/dtl"
+	},
+	[124216119978534] = {
+		name = "Ride a Pet",
+		url = "https://raw.githubusercontent.com/wadhiaubsjdh8yhwda/a/refs/heads/main/RideAPet"
+	},
+	[126987974021910] = {
+		name = "Illegal Soccer",
+		url = "https://raw.githubusercontent.com/wadhiaubsjdh8yhwda/a/refs/heads/main/IllegalSoccer"
+	},
+	[71704434889758] = {
+		name = "Drive A Kukirin!",
+		url = "https://raw.githubusercontent.com/wadhiaubsjdh8yhwda/a/refs/heads/main/DriveAKukirin"
+	},
+	[118805555015550] = {
+		name = "+1 Loot To Forge",
+		url = "https://raw.githubusercontent.com/wadhiaubsjdh8yhwda/a/refs/heads/main/LootToForge"
+	},
+	[85738654635245] = {
+		name = "Climb For Animals Eggs🥚",
+		url = "https://raw.githubusercontent.com/wadhiaubsjdh8yhwda/a/refs/heads/main/ClimbForAnimalsEggs"
+	},
+	[118915549367482] = {
+		name = "Dont Wake The Brainrots",
+		url = "https://raw.githubusercontent.com/wadhiaubsjdh8yhwda/a/refs/heads/main/dont%20wake%20the%20brainrots"
+	},
+	[136801880565837] = {
+		name = "[FPS] Flick",
+		url = "https://raw.githubusercontent.com/wadhiaubsjdh8yhwda/a/refs/heads/main/flick"
+	},
+	[136407404714540] = {
+		name = "Find the Brainrot [256]",
+		url = "https://raw.githubusercontent.com/wadhiaubsjdh8yhwda/a/refs/heads/main/findbrainrots"
+	},
+	[120135584963579] = {
+		name = "Don\'t Steal the Bubu",
+		url = "https://raw.githubusercontent.com/wadhiaubsjdh8yhwda/a/refs/heads/main/dstb"
+	},
+	[118614517739520] = {
+		name = "Blind Shot",
+		url = "https://raw.githubusercontent.com/wadhiaubsjdh8yhwda/a/refs/heads/main/blindshot"
+	},
+	[18799085098] = {
+		name = "Hide or Die!",
+		url = "https://raw.githubusercontent.com/wadhiaubsjdh8yhwda/a/refs/heads/main/hideordie"
+	},
+	[130594398886540] = {
+		name = "Garden Horizons",
+		url = "https://raw.githubusercontent.com/wadhiaubsjdh8yhwda/a/refs/heads/main/garden"
+	},
+	[131623223084840] = {
+		name = "Escape Tsunami For Brainrots!",
+		url = "https://raw.githubusercontent.com/wadhiaubsjdh8yhwda/a/refs/heads/main/etfb"
+	},
+	[86362492050446] = {
+		name = "Escape Tsunami For Brainrots!",
+		url = "https://raw.githubusercontent.com/wadhiaubsjdh8yhwda/a/refs/heads/main/etfb"
+	},
+	[111917342868480] = {
+		name = "Escape Tsunami For Brainrots - Trading Plaza",
+		url = "https://raw.githubusercontent.com/wadhiaubsjdh8yhwda/a/refs/heads/main/eftb2"
+	},
+	[123960881422060] = {
+		name = "Escape Tsunami For Brainrots - Arena",
+		url = "https://raw.githubusercontent.com/wadhiaubsjdh8yhwda/a/refs/heads/main/flick1"
+	},
+	[137629155365660] = {
+		name = "Escape Tsunami For Brainrots!",
+		url = "https://raw.githubusercontent.com/wadhiaubsjdh8yhwda/a/refs/heads/main/etfb"
+	}
+}
+
+for _, v in ipairs({
+	1962086868,
+	3582763398,
+	94971861814985,
+	2127551566,
+	7227293156,
+	7237795212,
+	2203399276,
+	78061339299150,
+	90821256595907,
+	130782057180440,
+	5253186791
+}) do
+	t1[v] = {
+		name = "Tower of Hell",
+		url = s1
+	}
+end
+
+local StarterGui = game:GetService("StarterGui")
+local PlaceId = game.PlaceId
+local GameId = game.GameId
+local v10 = t1[PlaceId] or ({
+	[1202096104] = {
+		name = "Driving Empire",
+		url = "https://raw.githubusercontent.com/wadhiaubsjdh8yhwda/a/refs/heads/main/DrivingEmpire"
+	},
+	[10770284142] = {
+		name = "Night Rider 🏍️",
+		url = "https://raw.githubusercontent.com/wadhiaubsjdh8yhwda/a/refs/heads/main/NightRider"
+	},
+	[10770566869] = {
+		name = "Be a Soccer Legend",
+		url = "https://raw.githubusercontent.com/wadhiaubsjdh8yhwda/a/refs/heads/main/BeASoccerLegend"
+	},
+	[10777723460] = {
+		name = "Unstable SMP FFA",
+		url = "https://raw.githubusercontent.com/wadhiaubsjdh8yhwda/a/refs/heads/main/UnstableSMPFFA"
+	},
+	[10770730129] = {
+		name = "Ragdoll Soccer",
+		url = "https://raw.githubusercontent.com/wadhiaubsjdh8yhwda/a/refs/heads/main/RagdollSoccer"
+	},
+	[10774204862] = {
+		name = "Volley Bomb",
+		url = "https://raw.githubusercontent.com/wadhiaubsjdh8yhwda/a/refs/heads/main/VolleyBomb"
+	},
+	[10776692342] = {
+		name = "Snipe For Animals",
+		url = "https://raw.githubusercontent.com/wadhiaubsjdh8yhwda/a/refs/heads/main/SnipeForAnimals"
+	},
+	[10775233577] = {
+		name = "Grow Wings",
+		url = "https://raw.githubusercontent.com/wadhiaubsjdh8yhwda/a/refs/heads/main/GrowWings"
+	},
+	[10768172922] = {
+		name = "RoWorld",
+		url = "https://raw.githubusercontent.com/wadhiaubsjdh8yhwda/a/refs/heads/main/RoFront"
+	},
+	[10766972131] = {
+		name = "Throw Food For Animals",
+		url = "https://raw.githubusercontent.com/wadhiaubsjdh8yhwda/a/refs/heads/main/ThrowFoodForAnimals"
+	},
+	[10774764208] = {
+		name = "Anime Pixel Legends",
+		url = "https://raw.githubusercontent.com/wadhiaubsjdh8yhwda/a/refs/heads/main/AnimePixelLegends"
+	},
+	[10775691788] = {
+		name = "Throw An Egg Into Space",
+		url = "https://raw.githubusercontent.com/wadhiaubsjdh8yhwda/a/refs/heads/main/ThrowAnEggIntoSpace"
+	},
+	[10767012496] = {
+		name = "Turbo Soccer",
+		url = "https://raw.githubusercontent.com/wadhiaubsjdh8yhwda/a/refs/heads/main/TurboSoccer"
+	}
+})[GameId]
+
+local function v11(p1, p2, p3)
+	local v12 = StarterGui
+
+	v12.SetCore(v12, "SendNotification", {
+		Title = p1 or "Mystrix Hub",
+		Text = p2,
+		Duration = p3 or 5
+	})
+end
+
+if not v10 then
+	v11("Mystrix Hub", "Game not supported!\nPlace ID: " .. tostring(PlaceId) .. "\nUniverse ID: " .. tostring(GameId) .. "\nJoin our Discord for support: https://discord.gg/46JkThWjPB", 10)
+
+	return
+end
+
+local url = v10.url
+
+if PlaceId == 123960881422060 then
+	local u14 = nil
+
+	local function v15()
+		u14 = workspace:WaitForChild("GameObjects", 5):WaitForChild("PlaceSpecific", 5):WaitForChild("tsunami_arena", 5):WaitForChild("FishingArenaMap", 5) ~= nil
+	end
+
+	u14 = false
+	pcall(v15)
+
+	if u14 then
+		url = "https://raw.githubusercontent.com/wadhiaubsjdh8yhwda/a/refs/heads/main/TOJ1"
+	else
+		local u16 = nil
+
+		local function v17()
+			u16 = workspace:WaitForChild("GameObjects", 5):WaitForChild("PlaceSpecific", 5):WaitForChild("tsunami_arena", 5):WaitForChild("MiningArenaMap", 5) ~= nil
+		end
+
+		u16 = false
+		pcall(v17)
+		url = u16 and "https://raw.githubusercontent.com/wadhiaubsjdh8yhwda/a/refs/heads/main/Blindshot" or url
+	end
+end
+
+v11("Mystrix Hub", "Loading script: " .. v10.name .. ". Please wait", 3)
+
+local function v18()
+	local response = game:HttpGet(url)
+
+	loadstring(response)()
+end
+
+local ok, result = pcall(v18)
+
+if ok then
+	v11("Mystrix Hub", "Script loaded successfully!", 3)
+else
+	v11("Mystrix Hub", "Error loading script:\n" .. tostring(result), 8)
+end
